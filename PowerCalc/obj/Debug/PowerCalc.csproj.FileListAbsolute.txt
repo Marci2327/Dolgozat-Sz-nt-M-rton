@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\obj\Debug\PowerCalc.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\obj\Debug\PowerCalc.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\obj\Debug\PowerCalc.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\bin\Debug\PowerCalc.exe.config
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\bin\Debug\PowerCalc.exe
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\bin\Debug\PowerCalc.pdb
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\obj\Debug\PowerCalc.exe
+C:\Users\tanulo\source\repos\PowerCalc_Szanto_Marton\PowerCalc\obj\Debug\PowerCalc.pdb
